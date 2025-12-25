@@ -1,0 +1,9 @@
+# NAME: direct.yaml
+# AUTHOR: narky
+# REPO: https://github.com/narky/clash-rules
+# UPDATED: 2025-12-25
+payload:
+  - DOMAIN,cn.bing.com
+  - DOMAIN-SUFFIX,baidu.com
+  - DOMAIN-SUFFIX,tencent.com
+  - DOMAIN-SUFFIX,opensuse.org
