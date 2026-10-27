@@ -3,6 +3,9 @@
 # REPO: https://github.com/narky/clash-rules
 # UPDATED: 2025-12-25
 payload:
+  - DOMAIN-SUFFIX,workers.dev
+  - DOMAIN-SUFFIX,skylineconnect.io
+  - DOMAIN-SUFFIX,jtti.cc
   - DOMAIN-SUFFIX,gzankun.com
   - DOMAIN-SUFFIX,titizz.com
   - DOMAIN-SUFFIX,yandex.ru

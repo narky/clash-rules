@@ -15,6 +15,45 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,static.cloudflareinsights.com
+  - DOMAIN-SUFFIX,broadcom.com
+  - DOMAIN-SUFFIX,tvbanywherena.com
+  - DOMAIN-SUFFIX,backwire.io
+  - DOMAIN-SUFFIX,boltdns.net
+  - DOMAIN-SUFFIX,tvbaw.com
+  - DOMAIN-SUFFIX,brightcove.net
+  - DOMAIN-SUFFIX,brightcove.com
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,exe.xyz
+  - DOMAIN-SUFFIX,exe.dev
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,apple.com
+  - DOMAIN-SUFFIX,paytr.com
+  - DOMAIN-SUFFIX,oyunfor.com
+  - DOMAIN-SUFFIX,pages.dev
+  - DOMAIN-SUFFIX,posthog.com
+  - DOMAIN-SUFFIX,vivaldi.com
+  - DOMAIN-SUFFIX,scootersoftware.com
+  - DOMAIN-SUFFIX,amazonaws.com
+  - DOMAIN-SUFFIX,stripecdn.com
+  - DOMAIN-SUFFIX,intercomassets.com
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,minimax.io
+  - DOMAIN-SUFFIX,safeway.com
+  - DOMAIN-SUFFIX,ipraft.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,brew.sh
+  - DOMAIN-SUFFIX,gologin.com
+  - DOMAIN-SUFFIX,squarespace-cdn.com
+  - DOMAIN-SUFFIX,squarespace.com
+  - DOMAIN-SUFFIX,typekit.net
+  - DOMAIN-SUFFIX,npmjs.com
+  - DOMAIN-SUFFIX,javbus.com
+  - DOMAIN-SUFFIX,xvideos-cdn.com
+  - DOMAIN-SUFFIX,pornhub.com
+  - DOMAIN-SUFFIX,xvideos.com
+  - DOMAIN-SUFFIX,twimg.com
+  - DOMAIN-SUFFIX,zed-themes.com
   - DOMAIN-SUFFIX,linuxiac.com
   - DOMAIN-SUFFIX,vircs.com
   - DOMAIN-SUFFIX,unsplash.com
